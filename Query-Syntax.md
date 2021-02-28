@@ -1,3 +1,5 @@
+To better understand the Menmos query syntax, be sure to take a look at the [Metadata Structure](https://github.com/menmos/menmos/wiki/Metadata-Structure) first.
+
 ## Features
 * Query tags & key/value fields
 * Arbitrary conjunction, disjunction and negation
